@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProductManager Web</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>ProductManager Web</h1>
+        <p>Sistema moderno de cadastro de produtos</p>
+    </header>
+
+    <main>
+
+        <section class="form-section">
+            <h2>Cadastrar Produto</h2>
+
+            <form id="productForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Nome do Produto"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="category"
+                    placeholder="Categoria"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="price"
+                    placeholder="Preço"
+                    required
+                >
+
+                <button type="submit">Salvar Produto</button>
+            </form>
+        </section>
+
+        <section class="list-section">
+            <h2>Produtos Cadastrados</h2>
+
+            <div id="productList"></div>
+        </section>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
